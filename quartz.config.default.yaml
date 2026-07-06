@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+   baseUrl: vmkykj27tb-eng.github.io/The-Catholic-Defense
   ignorePatterns:
     - private
     - templates
